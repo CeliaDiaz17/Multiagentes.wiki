@@ -5,13 +5,9 @@
 3. Es necesario tener Firefox instalado.
 ## Instalación
 ### Programa para la descarga y procesamiento de los datos
-En primer lugar deberemos hacer un git clone o descargar el zip del repositorio:
-
-`git clone https://github.com/CeliaDiaz17/Multiagentes.git`
-
-Una vez clonado el repositorio o descomprimido el proyecto en la ruta deseada deberemos ejecutar el archivo config.ps1
-
-`.\config.ps1` 
+1. En primer lugar deberemos hacer un git clone o descargar el zip del repositorio:: `git clone https://github.com/CeliaDiaz17/Multiagentes.git`
+2. Una vez clonado el repositorio o descomprimido el proyecto en la ruta deseada deberemos ejecutar el archivo config.ps1: `.\config.ps1`
+3. Ejecutar el siguiente comando para ejecutar el programa: `python main.py`
 
 ### Api
 1. Es necesario abrir una terminal y situarse en la carpeta Api del proyecto (si ya se encontraba en el directorio del proyecto puede usar el siguiente comando `cd Api`).
@@ -22,7 +18,5 @@ Una vez clonado el repositorio o descomprimido el proyecto en la ruta deseada de
 
 IMPORTANTE: una vez finalizado el uso de la api es muy importante ejecutar el siguiente comando para poder tirar el docker `docker-compose down`
 
-
-Tras esto el proyecto ya podrá ser ejecutado
-## Uso de la aplicación
-Al ejecutar el programa se nos mostrar un menú con distintas opciones:
+# Documentación
+La documentación del proyecto se encuentra en el siguiente [enlace]()
