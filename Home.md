@@ -14,7 +14,7 @@
 
 2. Tras esto ejecutaremos el siguiente comando para poder crear el docker y ejecutar la api: `docker-compose up --build`
 
-3. La api se ejecutara en el siguiente [enlace](http://127.0.0.1:8080/). 
+3. La api se ejecutara en [127.0.0.1:8080](http://127.0.0.1:8080/). 
 
 IMPORTANTE: una vez finalizado el uso de la api es muy importante ejecutar el siguiente comando para poder tirar el docker `docker-compose down`
 
