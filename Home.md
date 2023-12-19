@@ -10,7 +10,7 @@
 3. Ejecutar el siguiente comando para ejecutar el programa: `python main.py`
 
 ### Api
-1. Es necesario abrir una terminal y situarse en la carpeta Api del proyecto (si ya se encontraba en el directorio del proyecto puede usar el siguiente comando `cd Api`).
+1. Es necesario abrir una terminal y situarse en la carpeta Api del proyecto (si ya se encontraba en el directorio del proyecto puede usar el siguiente comando `cd API`).
 
 2. Tras esto ejecutaremos el siguiente comando para poder crear el docker y ejecutar la api: `docker-compose up --build`
 
